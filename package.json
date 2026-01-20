@@ -1,0 +1,19 @@
+{
+  "name": "hanenbow-lite",
+  "version": "1.0.0",
+  "description": "Browser-based Hanenbow Level 1 clone for Max 9 jweb",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "hanenbow",
+    "electroplankton",
+    "max",
+    "jweb",
+    "game"
+  ],
+  "author": "",
+  "license": "MIT"
+}

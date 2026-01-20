@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    pointer-events: auto;
+}
+
+/* GUI Panel Styles */
+#gui-container {
+    position: fixed;
+    top: 4px;
+    right: 4px;
+    z-index: 100;
+}
+
+.gui-panel {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 4px;
+    padding: 8px;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 9px;
+    min-width: 120px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.gui-panel.hidden {
+    transform: translateX(140px);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.gui-toggle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 2px 4px;
+    cursor: pointer;
+    font-size: 8px;
+    transition: color 0.2s;
+}
+
+.gui-toggle:hover {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.gui-section {
+    margin-bottom: 8px;
+}
+
+.gui-section:last-child {
+    margin-bottom: 0;
+}
+
+.gui-section h3 {
+    margin-bottom: 4px;
+    font-size: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #aaa;
+}
+
+.gui-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.gui-row label {
+    flex: 0 0 50px;
+}
+
+.gui-row input[type="range"] {
+    flex: 1;
+    margin: 0 4px;
+    height: 3px;
+    -webkit-appearance: none;
+    background: #444;
+    border-radius: 2px;
+    outline: none;
+}
+
+.gui-row input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.gui-row .value {
+    flex: 0 0 28px;
+    text-align: right;
+    font-family: monospace;
+    font-size: 8px;
+}
+
+.gui-button {
+    width: 100%;
+    padding: 4px;
+    background: #444;
+    border: none;
+    border-radius: 3px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 8px;
+    transition: background 0.2s;
+}
+
+.gui-button:hover {
+    background: #555;
+}
